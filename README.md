@@ -15,7 +15,7 @@ Security Engineer at NTQ and cybersecurity student at Hanoi University of Scienc
 [Portfolio and published research](https://namvuvan-research.github.io/)
 
 ## Contact
-- 📧 **Email**: vuvannam.sec@gmail.com
+- 📧 **Email**: contact.vuvannam@gmail.com
 - 🐦 **X/Twitter**: [@vuvannam_sec](https://x.com/vuvannam_sec)
 - 💻 **GitHub**: [@namvuvan-research](https://github.com/namvuvan-research)
 - 💼 **LinkedIn**: [namvuvan-security](https://www.linkedin.com/in/namvuvan-security)
